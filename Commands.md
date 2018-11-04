@@ -6,6 +6,7 @@
 |  `kb`   |`kb @user`|ban_members  |No       |Bans the mentioned user|
 |   `eval`|`eval <code>`|Bot owner|No  |Evaluates a Ruby expression  |
 | `kick`  | `kick @user`|  kick_members|   No |Kicks the mentioned user|
+| `kl`    | `kl <ID>`     |ban_members   |No   |Bans based on user ID, even after they leave the server|
 | `nuke`  |`nuke <number>`|manage_messages|No|Deletes the last `<number>` messages from the current channel|
 |`ping`   |`ping`       |No|90 secs|Returns the ping time based on message timestamps|
 |`quit`   |`quit`       |Bot owner|No|Shuts down the bot globally|
