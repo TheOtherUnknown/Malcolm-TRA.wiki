@@ -13,3 +13,6 @@
 |`serverinfo`|`serverinfo`|No|No|Returns basic info on the current server|
 |`userinfo`|`userinfo` OR `userinfo @user` OR `userinfo <id>`|No|No|Returns server-specific user information about you, a @user, or an ID. See limitations|
 |`verify`  |`verify`    |Join time >= 3 days|90 secs|Adds you to the configured "verified" role|
+
+### Userinfo limitations 
+Due to Discord API restrictions, user information can can only be retrieved for users which the bot shares a server with. Retrieving information for users not in the current sever can lead to odd behavior.
