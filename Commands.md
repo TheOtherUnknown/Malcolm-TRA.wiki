@@ -1,1 +1,15 @@
-In-depth command docs here!
+### In-depth command documentation 
+
+
+| Command | Usage | Restricted? | Ratelimit? | Behavior |
+|---------|-------|-------------|------------|----------|
+|  `kb`   |`kb @user`|ban_members  |No       |Bans the mentioned user|
+|   `eval`|`eval <code>`|Bot owner|No  |Evaluates a Ruby expression  |
+| `kick`  | `kick @user`|  kick_members|   No |Kicks the mentioned user|
+| `nuke`  |`nuke <number>`|manage_messages|No|Deletes the last `<number>` messages from the current channel|
+|`ping`   |`ping`       |No|90 secs|Returns the ping time based on message timestamps|
+|`quit`   |`quit`       |Bot owner|No|Shuts down the bot globally|
+|`rr`     |`rr`         |No|1 day on loss|Russian roulette, kicks the unlucky user|
+|`serverinfo`|`serverinfo`|No|No|Returns basic info on the current server|
+|`userinfo`|`userinfo` OR `userinfo @user` OR `userinfo <id>`|No|No|Returns server-specific user information about you, a @user, or an ID. See limitations|
+|`verify`  |`verify`    |Join time >= 3 days|90 secs|Adds you to the configured "verified" role|
