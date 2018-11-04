@@ -1,3 +1,7 @@
+## Adding commands and events
+
+Following `discordrb`'s [documentation](http://www.rubydoc.info/gems/discordrb), adding new commands and events is "easy"
+
 ### Adding a command
 
 Create a new `*.rb` file here for your command: `/src/modules/commands/my_command.rb`
