@@ -12,6 +12,7 @@
 |`quit`   |`quit`       |Bot owner|No|Shuts down the bot globally|
 |`rr`     |`rr`         |No|1 day on loss|Russian roulette, kicks the unlucky user|
 |`serverinfo`|`serverinfo`|No|No|Returns basic info on the current server|
+|`trivia` |`trivia start` OR `trivia add`|Yes, add function|No|start: Starts a trivia game in the current channel add: Allows the owner to add questions to the DB
 |`userinfo`|`userinfo` OR `userinfo @user` OR `userinfo <id>`|No|No|Returns server-specific user information about you, a @user, or an ID. See limitations|
 |`verify`  |`verify`    |Join time >= 3 days|90 secs|Adds you to the configured "verified" role|
 
